@@ -1,0 +1,16 @@
+.build/
+DerivedData/
+xcuserdata/
+__pycache__/
+.DS_Store
+/reference-ui/
+/.swiftpm/
+/Resources/Dictionary.sqlite
+/Resources/Dictionary.sqlite-*
+/Resources/Dictionary.building
+*.xcuserstate
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
