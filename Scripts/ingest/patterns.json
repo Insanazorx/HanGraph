@@ -1,0 +1,65 @@
+[
+  {
+    "id": "mc-k-yue-k",
+    "system": "cantonese",
+    "from": "−k",
+    "to": "−k",
+    "source": "cheung",
+    "examples": [["國", "kwok", "3735", "gwok3"], ["木", "muwk", "3197", "muk6"], ["竹", "trjuwk", "3214", "zuk1"]],
+    "contrasts": [["日", "nyit", "3284", "jat6"]]
+  },
+  {
+    "id": "mc-k-ko-k",
+    "system": "korean",
+    "from": "−k",
+    "to": "−ㄱ",
+    "source": "ito-feldman",
+    "examples": [["國", "kwok", "3735", "국"], ["木", "muwk", "3197", "목"], ["竹", "trjuwk", "3214", "죽"], ["學", "haewk", "3280", "학"]],
+    "contrasts": [["日", "nyit", "3284", "일"]]
+  },
+  {
+    "id": "mc-k-vi-c",
+    "system": "vietnamese",
+    "from": "−k",
+    "to": "−c / −ch",
+    "source": "kirby-alves",
+    "examples": [["國", "kwok", "3735", "quốc"], ["木", "muwk", "3197", "mộc"], ["竹", "trjuwk", "3214", "trúc"], ["白", "baek", "3596", "bạch"]],
+    "contrasts": [["日", "nyit", "3284", "nhật"]]
+  },
+  {
+    "id": "mc-k-ja-ku-ki",
+    "system": "on",
+    "from": "−k",
+    "to": "−ク / −キ",
+    "source": "heffernan",
+    "examples": [["國", "kwok", "3735", "コク"], ["各", "kak", "3574", "カク"], ["石", "dzyek", "3653", "セキ"]],
+    "contrasts": [["月", "ngjwot", "3354", "ゲツ"]]
+  },
+  {
+    "id": "mc-t-ko-l",
+    "system": "korean",
+    "from": "−t",
+    "to": "−ㄹ",
+    "source": "ito-feldman",
+    "examples": [["日", "nyit", "3284", "일"], ["月", "ngjwot", "3354", "월"], ["吉", "kjit", "3291", "길"]],
+    "contrasts": [["國", "kwok", "3735", "국"]]
+  },
+  {
+    "id": "mc-t-vi-t",
+    "system": "vietnamese",
+    "from": "−t",
+    "to": "−t",
+    "source": "kirby-alves",
+    "examples": [["日", "nyit", "3284", "nhật"], ["月", "ngjwot", "3354", "nguyệt"], ["吉", "kjit", "3291", "cát"]],
+    "contrasts": [["國", "kwok", "3735", "quốc"]]
+  },
+  {
+    "id": "mc-t-ja-chi-tsu",
+    "system": "on",
+    "from": "−t",
+    "to": "−チ / −ツ",
+    "source": "heffernan",
+    "examples": [["日", "nyit", "3284", "ニチ"], ["月", "ngjwot", "3354", "ゲツ"], ["吉", "kjit", "3291", "キツ"]],
+    "contrasts": [["國", "kwok", "3735", "コク"]]
+  }
+]
